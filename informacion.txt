@@ -5,3 +5,5 @@ mi edad es 33 años
 Vivo en Santa Marta
 
 Tengo moto
+
+ME gustan las series y el futbol
